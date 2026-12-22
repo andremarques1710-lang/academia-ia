@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Academia IA — Do Zero ao Domínio",
+  "short_name": "Academia IA",
+  "description": "Curso progressivo e interativo de Inteligência Artificial do zero ao domínio: 6 níveis, 18 lições, 10 laboratórios práticos, oficina de prompts e flashcards.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
